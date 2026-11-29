@@ -6,10 +6,13 @@ Herdr keeps working exactly as before.
 
 ![state](https://img.shields.io/badge/herdr-%3E%3D0.8.0-blue) ![license](https://img.shields.io/badge/license-MIT-green) [![ci](https://github.com/hasuwini77/herdr-spinner/actions/workflows/ci.yml/badge.svg)](https://github.com/hasuwini77/herdr-spinner/actions/workflows/ci.yml)
 
+![Three agents working in the Herdr sidebar, each with a rotating braille spinner](docs/demo.gif)
+
 ## Why
 
-Herdr renders agent status as a **static** glyph. In `src/ui/status.rs`,
-`state_icon_symbol` returns one character per state with no frame cycling:
+Herdr renders agent status as a **static** glyph. In
+[`src/client/shell.rs`](https://github.com/herdrdev/herdr/blob/v0.9.5/src/client/shell.rs#L178-L197)
+(v0.9.5), `status_icon` returns one character per state with no frame cycling:
 
 | state          | `dots` | `symbols` |
 | -------------- | ------ | --------- |
@@ -33,6 +36,12 @@ herdr pane report-metadata <pane> --source hasuwini77.spinner --token spin=⣾ -
 which feeds the `$spin` token you reference from `ui.sidebar.agents.rows`.
 
 ## Install
+
+```sh
+herdr plugin install hasuwini77/herdr-spinner
+```
+
+To hack on it, clone it and link the folder instead:
 
 ```sh
 git clone https://github.com/hasuwini77/herdr-spinner ~/dev/herdr-spinner
