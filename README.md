@@ -6,7 +6,7 @@ Herdr keeps working exactly as before.
 
 ![state](https://img.shields.io/badge/herdr-%3E%3D0.8.0-blue) ![license](https://img.shields.io/badge/license-MIT-green) [![ci](https://github.com/hasuwini77/herdr-spinner/actions/workflows/ci.yml/badge.svg)](https://github.com/hasuwini77/herdr-spinner/actions/workflows/ci.yml)
 
-![Three agents working in the Herdr sidebar, each with a rotating braille spinner](docs/demo.gif)
+![Agents working in the Herdr sidebar, each with a rotating braille spinner next to its state](docs/demo.gif)
 
 ## Why
 
